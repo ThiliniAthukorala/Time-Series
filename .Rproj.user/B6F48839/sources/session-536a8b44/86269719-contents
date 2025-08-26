@@ -1,0 +1,39 @@
+---
+title: "Methods"
+output: html_document
+date: "2025-08-26"
+---
+```{r}
+
+```
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r}
+births<- scan("https://robjhyndman.com/tsdldata/data/nybirths.dat")
+
+birthtimeseries <- ts(births, frequency = 12, start = c(1946,1))
+birthtimeseries
+
+plot(birthtimeseries)
+points(birthtimeseries, pch=16, col="red")
+
+dt1<- decompose(birthtimeseries)
+plot(dt1)
+ 
+```
+```{r}
+souvenir <- scan("https://robjhyndman.com/tsdldata/data/fancy.dat")
+
+souvenirtimeseries<-ts(souvenir, frequency = 12, start = c(1987,1))
+souvenirtimeseries
+
+plot(souvenirtimeseries)
+points(souvenirtimeseries,puh=16,col="red")
+
+dt2<-decompose(souvenirtimeseries,type = c("multiplicative"))
+plot(dt2)
+```
+

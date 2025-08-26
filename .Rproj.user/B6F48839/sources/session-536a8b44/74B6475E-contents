@@ -1,0 +1,6 @@
+births<-("https://robjhyndman.com/tsdldata/data/nybirths.dat")
+
+birthtimeseries <- ts(births, frequency = 12, start = c(1946,1))
+birthtimeseries
+
+

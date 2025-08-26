@@ -1,0 +1,24 @@
+---
+title: "Methods"
+output: html_document
+date: "2025-08-26"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r}
+births<- scan("https://robjhyndman.com/tsdldata/data/nybirths.dat")
+
+birthtimeseries <- ts(births, frequency = 12, start = c(1946,1))
+birthtimeseries
+
+plot(birthtimeseries)
+points(birthtimeseries, pch=16, col="red")
+
+dt1<- decompose(birthtimeseries)
+plot(dt1)
+ 
+```
+

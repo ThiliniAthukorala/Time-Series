@@ -1,0 +1,3 @@
+"0",""
+"0","dt2<-decompose(souvenirtimeseries,type = c(""multiplicative""))"
+"0","plot(dt2)"

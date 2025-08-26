@@ -1,0 +1,3 @@
+"0",""
+"0","dt1<- decompose(birthtimeseries)"
+"0","plot(dt1)"
